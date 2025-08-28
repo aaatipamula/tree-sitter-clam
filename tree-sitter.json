@@ -1,0 +1,40 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "clam",
+      "camelcase": "CLam",
+      "title": "CLam",
+      "scope": "source.clam",
+      "file-types": [
+        "lam"
+      ],
+      "injection-regex": "^clam$",
+      "class-name": "TreeSitterClam"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "A parser for the basic lambda calculus",
+    "authors": [
+      {
+        "name": "Aniketh Aatipamula",
+        "email": "aaatipamula@gmail.com",
+        "url": "https://aniketh.dev/"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/aaatipamula/tree-sitter-clam.git"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
